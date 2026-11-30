@@ -1,0 +1,11 @@
+services:
+  karteikarten:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - sq-daten:/data
+    expose:
+      - "3000"
+
+volumes:
+  sq-daten:
